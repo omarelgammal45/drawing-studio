@@ -13,13 +13,24 @@
 <main class="guide">
 <h1>User guide</h1>
 <p>Engineering Drawing Studio draws circuit diagrams and scientific plots for reports and papers, turns pen strokes and scanned circuits into editable schematics, and exports PNG, SVG, PDF and editable LaTeX (CircuitikZ and PGFPlots).</p>
-<p><strong>This is a beta.</strong> Recognition makes mistakes, so compare every converted circuit with your original. The app was tested in Chrome on Linux only. Windows, Mac, Edge, Firefox, Safari and real tablets have not been tested yet.</p>
-<nav class="toc" aria-label="Contents"><ul><li><a href="#start">Start</a></li><li><a href="#changing-wires">Changing wires</a></li><li><a href="#draw-a-circuit-by-hand">Draw a circuit by hand</a></li><li><a href="#turn-a-photo-or-scan-into-a-circuit">Turn a photo or scan into a circuit</a></li><li><a href="#plot-your-data">Plot your data</a></li><li><a href="#rf-and-data-converter-parts">RF and data converter parts</a></li><li><a href="#align-a-differential-circuit">Align a differential circuit</a></li><li><a href="#your-own-parts">Your own parts</a></li><li><a href="#drawing-configs">Drawing configs</a></li><li><a href="#latex-preview">LaTeX preview</a></li><li><a href="#examples">Examples</a></li><li><a href="#problems-and-ideas">Problems and ideas</a></li></ul></nav>
+<p><strong>This is a beta.</strong> Recognition makes mistakes, so compare every converted circuit with your original. The app was tested in Chrome on Linux only. Windows, Mac, Edge, Firefox, Safari and real phones and tablets have not been tested yet.</p>
+<nav class="toc" aria-label="Contents"><ul><li><a href="#start">Start</a></li><li><a href="#phones-and-tablets">Phones and tablets</a></li><li><a href="#changing-wires">Changing wires</a></li><li><a href="#draw-a-circuit-by-hand">Draw a circuit by hand</a></li><li><a href="#turn-a-photo-or-scan-into-a-circuit">Turn a photo or scan into a circuit</a></li><li><a href="#plot-your-data">Plot your data</a></li><li><a href="#rf-and-data-converter-parts">RF and data converter parts</a></li><li><a href="#align-a-differential-circuit">Align a differential circuit</a></li><li><a href="#your-own-parts">Your own parts</a></li><li><a href="#drawing-configs">Drawing configs</a></li><li><a href="#latex-preview">LaTeX preview</a></li><li><a href="#examples">Examples</a></li><li><a href="#problems-and-ideas">Problems and ideas</a></li></ul></nav>
 <h2 id="start">Start</h2>
-<p><a href="EngineeringDrawingStudio.html">Open the app</a> in Chrome or Edge on a computer. There is nothing to install and no account.</p>
+<p><a href="EngineeringDrawingStudio.html">Open the app</a> in Chrome or Edge. A computer gives you the most room, and there is a layout for phones and tablets. There is nothing to install and no account.</p>
 <p><strong>To use it offline</strong>, <a href="EngineeringDrawingStudio.html" download>download the app</a> as one HTML file and open it by double-clicking. A downloaded copy does not update itself.</p>
 <p><strong>Save your work.</strong> The app saves automatically in your browser, but only in that browser, and clearing the browser&#39;s data deletes it. Use <strong>File &gt; Save project file</strong> for anything you want to keep.</p>
-<p><strong>Privacy.</strong> Your drawings, photos and data stay on your computer, and no AI service is used. The one exception is a button in the LaTeX export that opens your figure in Overleaf: pressing it sends that figure to overleaf.com. The web page itself is hosted by GitHub, which may log visits as any web host does.</p>
+<p><strong>Privacy.</strong> Your drawings, photos and data stay on your device, and no AI service is used. The one exception is a button in the LaTeX export that opens your figure in Overleaf: pressing it sends that figure to overleaf.com. The web page itself is hosted by GitHub, which may log visits as any web host does.</p>
+<h2 id="phones-and-tablets">Phones and tablets</h2>
+<p>The app adapts to small screens. This layout is new and was tested only with a simulated touch screen in Chrome, not on real phones or tablets. Below 960 px of width one side panel is open at a time (<strong>Parts</strong>, <strong>Properties</strong>); on a phone the panel slides in below the drawing and the workspaces move to the bottom. A phone held sideways has its own compact layout.</p>
+<ul>
+<li>Two fingers zoom and move, one finger on empty paper moves the sheet.</li>
+<li>Tap a part to select it, drag to move it, hold it for the menu, tap twice to rename it.</li>
+<li>Tap a part in the list, then tap the sheet. Slide before lifting to aim.</li>
+<li>Wires: tap the start, each corner and the end, or drag from an open terminal. <strong>Finish</strong> ends a wire in empty space.</li>
+<li>The two-squares button selects several parts by tapping or with a box.</li>
+<li>Tap the open sheet&#39;s name again to rename, duplicate or delete it.</li>
+<li>A table cell opens for typing with one tap.</li>
+</ul>
 <h2 id="changing-wires">Changing wires</h2>
 <p>Click a wire to get handles. Drag a round handle (an end) onto any wire or terminal to connect it, a square handle (a corner) to reshape the wire, or the wire itself to shift a segment. Shift gives a straight diagonal. Right-click and choose <em>Add a bend here</em> for a new corner. An open end (red cross) can be dragged without selecting the wire first.</p>
 <h2 id="draw-a-circuit-by-hand">Draw a circuit by hand</h2>
