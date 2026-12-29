@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User guide: Engineering Drawing Studio</title>
+<meta name="description" content="How to draw, convert, plot and export with Engineering Drawing Studio.">
+<meta property="og:title" content="User guide: Engineering Drawing Studio"><meta property="og:description" content="How to draw, convert, plot and export with Engineering Drawing Studio."><meta property="og:image" content="https://omarelgammal45.github.io/drawing-studio/img/circuit.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231257a6'/%3E%3Cpath d='M3 16h6l2-6 4 12 4-12 4 12 2-6h4' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>Engineering Drawing Studio</b><a href="./">Home</a><a href="guide.html">User guide</a><a href="https://github.com/omarelgammal45/drawing-studio/issues">Report a problem</a></header>
+<main class="guide">
+<h1>User guide</h1>
+<p>Engineering Drawing Studio draws circuit diagrams and scientific plots for reports and papers, turns pen strokes and scanned circuits into editable schematics, and exports PNG, SVG, PDF and editable LaTeX (CircuitikZ and PGFPlots).</p>
+<p><strong>This is a beta.</strong> Recognition makes mistakes, so compare every converted circuit with your original. The app was tested in Chrome on Linux only. Windows, Mac, Edge, Firefox, Safari and real tablets have not been tested yet.</p>
+<nav class="toc" aria-label="Contents"><ul><li><a href="#start">Start</a></li><li><a href="#changing-wires">Changing wires</a></li><li><a href="#draw-a-circuit-by-hand">Draw a circuit by hand</a></li><li><a href="#turn-a-photo-or-scan-into-a-circuit">Turn a photo or scan into a circuit</a></li><li><a href="#plot-your-data">Plot your data</a></li><li><a href="#rf-and-data-converter-parts">RF and data converter parts</a></li><li><a href="#align-a-differential-circuit">Align a differential circuit</a></li><li><a href="#your-own-parts">Your own parts</a></li><li><a href="#drawing-configs">Drawing configs</a></li><li><a href="#latex-preview">LaTeX preview</a></li><li><a href="#examples">Examples</a></li><li><a href="#problems-and-ideas">Problems and ideas</a></li></ul></nav>
+<h2 id="start">Start</h2>
+<p><a href="EngineeringDrawingStudio.html">Open the app</a> in Chrome or Edge on a computer. There is nothing to install and no account.</p>
+<p><strong>To use it offline</strong>, <a href="EngineeringDrawingStudio.html" download>download the app</a> as one HTML file and open it by double-clicking. A downloaded copy does not update itself.</p>
+<p><strong>Save your work.</strong> The app saves automatically in your browser, but only in that browser, and clearing the browser&#39;s data deletes it. Use <strong>File &gt; Save project file</strong> for anything you want to keep.</p>
+<p><strong>Privacy.</strong> Your drawings, photos and data stay on your computer, and no AI service is used. The one exception is a button in the LaTeX export that opens your figure in Overleaf: pressing it sends that figure to overleaf.com. The web page itself is hosted by GitHub, which may log visits as any web host does.</p>
+<h2 id="changing-wires">Changing wires</h2>
+<p>Click a wire to get handles. Drag a round handle (an end) onto any wire or terminal to connect it, a square handle (a corner) to reshape the wire, or the wire itself to shift a segment. Shift gives a straight diagonal. Right-click and choose <em>Add a bend here</em> for a new corner. An open end (red cross) can be dragged without selecting the wire first.</p>
+<h2 id="draw-a-circuit-by-hand">Draw a circuit by hand</h2>
+<ol>
+<li>Open <strong>Draw</strong> and draw with a mouse, a finger or a pen. Pen pressure sets the line width. Two fingers pan and zoom. Once a pen is used, fingers stop drawing, so a resting palm does nothing (<strong>Finger draws</strong> turns that back on).</li>
+<li>Press <strong>Convert to Digital Diagram</strong>. Your drawing stays as it is; the result appears beside it. <strong>Drawing</strong>, <strong>Digital</strong> and <strong>Side by side</strong> switch the view at any time.</li>
+<li>Answer what is uncertain. <strong>Automatic</strong> lists all questions at once. <strong>Assisted</strong> zooms to one question at a time and opens the circuit only when all are answered; the app changes to it by itself when much of a drawing is unclear.</li>
+<li>Click any box to change a symbol, its direction, name or value. <strong>Open in Circuit editor</strong> makes a normal circuit in which parts can be moved, rotated and rewired. Block diagrams open there too.</li>
+<li>You can draw more later and convert again. Answers are kept wherever nothing was redrawn.</li>
+</ol>
+<p><strong>Suggestions.</strong> After a zigzag, two plates, a circle, a rectangle or an arrow, the app offers the clean shape. Use it, pick another reading, or ignore it. Your strokes are never replaced, only shown lighter under the clean symbol. For anything else, select the strokes and choose <strong>Read as…</strong>.</p>
+<p><strong>Shapes with a meaning.</strong> A triangle is an amplifier; with a small ring at its tip it is an inverter. Corners may stay open or run over. A ring or small scribble on the free end of a wire is a terminal. A circle is a source, summing node or mixer when it holds the sign for one; empty or with a word in it, it becomes a round block that wires connect to. The same <strong>Circle</strong> is in the parts library, and any block has a <em>Round outline</em> option.</p>
+<p><strong>What counts as connected.</strong> A filled dot joins wires. Two wires that cross without a dot stay apart. A line that stops short of a wire or a symbol is asked about. One exception: an arrow that points at a box from close by is taken to reach it.</p>
+<p><strong>Transistor arrows matter.</strong> NMOS and PMOS are told apart by the source arrow or the gate bubble, as in the figures.</p>
+<p><strong>Accuracy.</strong> Clean drawings mostly come out right. Handwritten words are the weak spot, so check the labels. A drawing that looks right can still have a wrong connection: compare it with yours.</p>
+<h2 id="turn-a-photo-or-scan-into-a-circuit">Turn a photo or scan into a circuit</h2>
+<ol>
+<li>Open <strong>Digitize</strong> and drop, paste or choose a PNG, JPG or PDF. PDF pages can be chosen in the left panel.</li>
+<li>The left pane shows your picture with every finding boxed, the right pane the rebuilt circuit.</li>
+<li>Answer the questions on the left. Orange means uncertain: a symbol, a label, a crossing, a break in a wire, or a terminal without a wire. Nothing uncertain is accepted without a mark.</li>
+<li>Click any box to change the symbol, direction, name or value. <strong>Add part</strong> and <strong>Add text</strong> cover what was missed; <strong>Crop</strong> and <strong>Ink</strong> help with busy or faint pages.</li>
+<li><strong>Open in Circuit editor</strong> makes a normal, fully editable circuit. Unanswered questions stay marked in orange there, and the export dialog warns about them.</li>
+</ol>
+<p>What helps: dark pen on plain or lined paper, a photo from straight above, filled dots at every junction, op-amp signs drawn clearly.</p>
+<p><strong>Printed figures.</strong> Plots beside a circuit are left out and shaded in the picture; <strong>Read as circuit</strong> takes them in after all. Dashed outlines, dashed lines and waveforms that touch no part come across as editable drawing, not as wires. AND, OR, NAND, NOR, XOR gates, inverters and comparators with a step mark are recognised. Arrowheads on signal lines are kept as arrows on the wires. On 48 figures from textbooks that were not used for tuning, 493 of 518 symbols came out right and 24 were added wrongly; amplifiers with a letter, antennas and some switches are the usual misses. Connections in those figures were not counted. Two labels with the same voltage name are asked about, since equal names count as one net and a small + or - may have been missed.</p>
+<p>Known limits: on real photos of circuits by people it had never seen, it got about 4 symbols in 5 right, so compare every result with your drawing. Clean, simple circuits work best; dense pages need corrections. It knows 32 symbols: R, L, C, diode, Zener, NMOS, PMOS, NPN, PNP, op amp, amplifier, DC, AC and current sources, battery, controlled sources, ground, supply, port, switch, mixer, adder, comparator, antenna, rectangular blocks and six logic gates. Antennas are usually missed. Gates are reliable in printed figures, but in photos of hand-drawn ones only about a third were recognised, and gates with more than two inputs stay a block. Other symbols (flip-flops, varactors, filter and ADC symbols, lamps, fuses, thyristors and so on) should appear as a block with a question, but are often mistaken for a known part. A transformer is read as two inductors. The photos hardly contain MOSFETs, so those rest on simulated drawings and one real page. Plus and minus signs on names such as Vin+ are sometimes missed. Diagonal bridges are redrawn with right angles. Long words and formulas are read poorly. HEIC photos must be saved as JPG first.</p>
+<h2 id="plot-your-data">Plot your data</h2>
+<ol>
+<li>Open <strong>Plot</strong> and bring in data: <strong>Paste</strong> cells from Excel, <strong>Import</strong> a CSV file, type into the table, or <strong>Generate</strong> a response from a formula or transfer function.</li>
+<li><strong>Set up as</strong> prepares the axes for a common figure: Bode, noise density, spectrum, transient, eye diagram, transfer curve and others. It never changes your data.</li>
+<li>Click a curve to set its type, interpolation, colour and markers. Smoothed curves keep your original points visible if you want them.</li>
+<li>The toolbar adds text, arrows, markers and dimension lines. <strong>Example plots</strong> shows one figure of each kind.</li>
+<li><strong>Export</strong> writes PNG, SVG, PDF, or PGFPlots code that contains the data, so the figure can still be edited in LaTeX.</li>
+</ol>
+<h2 id="rf-and-data-converter-parts">RF and data converter parts</h2>
+<p>The library also holds parts and circuits that recur in RF and data converter textbooks, all redrawn as editable vectors: comparators, switches with a control line, tapped inductors and transformers, MOS varactor, crystal, antenna, filters, phase shifter, coupler, limiter, quantizer, multiplexer and others. <strong>Circuit templates</strong> adds 23 circuits, among them two-stage and telescopic op amps, bandgap, LDO, StrongARM latch, bootstrapped switch, charge-redistribution DAC, pipelined and time-interleaved ADC, delta-sigma modulators, receivers and transmitters, mixers, common-gate LNA, Doherty PA and CML divider. A few symbols have no CircuitikZ part and are exported as plain TikZ, with a note.</p>
+<h2 id="align-a-differential-circuit">Align a differential circuit</h2>
+<p>Press <strong>S</strong> in the Circuit editor, or use the symmetry button in the toolbar. The app reads the netlist, finds the matched halves (input pair, loads, cascodes, cross-coupled pairs), draws a dashed symmetry line and mirrors the left half onto the right. Tail devices move onto the line. Parts without a counterpart, such as the diode connection and the single output of a 5T OTA, stay as they are. Connections never change: if there is no room for a mirrored half, nothing is moved and the app says so.</p>
+<p>The Symmetry panel (nothing selected) lists the matched pairs, mirrors the right half instead, and shows or hides the line. The line is an ordinary dashed line, so it is exported with the figure unless you remove it.</p>
+<p>Limits: the line is always vertical, and matching starts from two transistors that share a source or emitter node, are joined there through resistors, or are cross-coupled. Circuits built only from op-amp symbols are not detected.</p>
+<h2 id="your-own-parts">Your own parts</h2>
+<ol>
+<li>Select what you drew (a circuit, a few devices, or plain lines and rectangles) and choose <strong>Save as my part</strong>, in the right panel or the right-click menu.</li>
+<li>Choose how it is placed: a <strong>symbol</strong> (one component, drawn as you see it), a <strong>box with pins</strong> (a rectangle with pin names), or an <strong>editable group</strong> (every device and wire separately).</li>
+<li>Check the pins. Ports in the selection become pins with their names; terminals and wire ends that are open in the selection become pins too. For a hand-made symbol, draw it with lines and put a port where each pin belongs.</li>
+</ol>
+<p>Parts are listed under <strong>My parts</strong> at the top of the library. Drag or click to place; right-click to edit the drawing, rename pins, or delete. Changing a part updates every placed copy in the open project. <strong>Break up</strong> turns a placed symbol into separate parts. A part can use other parts of yours.</p>
+<p>The <a href="examples/serdes-parts.edslib.json" download>SerDes parts library</a> holds seven to start from: StrongARM latch, CTLE and DFE tap as editable circuits, box symbols for a StrongARM, a CTLE and a DFE slice, and a MOS varactor. Load it with <strong>My parts, … , Load library from a file</strong>.</p>
+<h2 id="drawing-configs">Drawing configs</h2>
+<p>The four built-in styles never change; <strong>Textbook: Analog</strong> is the default. Click an empty spot and choose <strong>Save as a new config</strong> to keep your own look beside them: symbol variants (MOSFET with a source arrow, with a bubble, or plain; zigzag or box resistor; inductor; ground), line weights, font, label size, symbol colour and grid options. Clicking a config switches the sheet and never changes connections. Changing a config updates every sheet that uses it. <strong>New sheets use</strong> picks the one for new circuit sheets. LaTeX export follows symbols and line weights, and uses the font of your document.</p>
+<p>Parts and configs are stored in this browser, and each project file carries the ones it uses, so it opens the same on another computer. If your library has a different version by then, the project is kept as drawn and the app offers yours. <strong>My parts, … , Save library to a file</strong> makes a backup or moves everything to another browser.</p>
+<p>Limits: supplies and grounds drawn inside a symbol are not pins, so give the part a VDD or VSS port if its supply should appear in the netlist around it. Digitize does not recognise your own symbols.</p>
+<h2 id="latex-preview">LaTeX preview</h2>
+<p>LaTeX export needs nothing extra. The preview in the export dialog is the app&#39;s own drawing. To see a real compile, use the Overleaf button, or do this on a computer with Python 3.8+ and a LaTeX distribution (MiKTeX or TeX Live with <code>circuitikz</code> and <code>pgfplots</code>):</p>
+<ol>
+<li>Download the app and <a href="run.py" download>run.py</a> into the same folder.</li>
+<li>Run <code>python run.py</code> there. The app opens at <a href="http://127.0.0.1:8765">http://127.0.0.1:8765</a> and compiles with your own <code>pdflatex</code>.</li>
+</ol>
+<p>Drawings saved on the web page do not appear there by themselves. Move them with a project file.</p>
+<h2 id="examples">Examples</h2>
+<p>Download a file, then open it with <strong>File &gt; Open a project file</strong>.</p>
+<ul>
+<li><a href="examples/amplifiers.eds.json" download>Amplifier stages</a></li>
+<li><a href="examples/pll-and-serdes.eds.json" download>PLL and SerDes diagrams</a></li>
+<li><a href="examples/plots.eds.json" download>Every plot type</a></li>
+<li><a href="examples/hand-drawn-scan.eds.json" download>A simulated hand-drawn scan</a></li>
+<li><a href="examples/pen-drawings.eds.json" download>Two simulated pen drawings</a></li>
+<li><a href="examples/serdes-parts.edslib.json" download>SerDes parts library</a> (load it with <strong>My parts, … , Load library from a file</strong>)</li>
+</ul>
+<h2 id="problems-and-ideas">Problems and ideas</h2>
+<p>Report them under <a href="https://github.com/omarelgammal45/drawing-studio/issues">Issues</a>. Say which browser and system you use. Issues are public, so attach a drawing only if anyone may see it.</p>
+</main>
+<footer>Free to use, provided as is. Figures you make are yours. <a href="LICENSE.txt">Terms of use</a> · <a href="THIRD-PARTY-NOTICES.txt">Third-party notices</a><br>Recognition was trained partly on <a href="https://doi.org/10.5281/zenodo.17469897">CGHD</a> by Johannes Bayer (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</footer>
+</body>
+</html>

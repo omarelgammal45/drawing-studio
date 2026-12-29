@@ -1,0 +1,18 @@
+Engineering Drawing Studio (beta)
+Copyright (c) 2026 omarelgammal45 (https://github.com/omarelgammal45). All rights reserved except as stated here.
+
+You may, free of charge:
+- use the app for any purpose, including at work and in commercial or academic publications;
+- keep copies of it, and pass on unchanged copies free of charge together with this file and
+  THIRD-PARTY-NOTICES.txt.
+
+Figures, files and data you make with the app are yours. No credit is required.
+
+You may not sell the app, or distribute changed versions of it, without written permission.
+
+The parts listed in THIRD-PARTY-NOTICES.txt are the work of others and stay under their own licenses. Nothing here
+limits the rights those licenses give you.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IT IS A BETA AND MAY MISREAD DRAWINGS,
+LOSE DATA OR PRODUCE WRONG FIGURES. CHECK EVERY RESULT BEFORE YOU RELY ON IT. TO THE EXTENT THE LAW ALLOWS, THE AUTHOR
+IS NOT LIABLE FOR ANY DAMAGE ARISING FROM ITS USE.

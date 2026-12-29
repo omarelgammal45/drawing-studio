@@ -1,0 +1,1645 @@
+{
+ "format": "engineering-drawing-studio-library",
+ "version": 1,
+ "parts": [
+  {
+   "id": "my:eds-strongarm",
+   "name": "StrongARM latch",
+   "as": "group",
+   "items": [
+    {
+     "t": "wire",
+     "id": "w1",
+     "pts": [
+      {
+       "x": -290,
+       "y": -160
+      },
+      {
+       "x": 290,
+       "y": -160
+      }
+     ],
+     "bar": true
+    },
+    {
+     "t": "comp",
+     "id": "c2",
+     "kind": "label",
+     "x": 290,
+     "y": -160,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "VDD"
+     },
+     "ldx": 18,
+     "ldy": 11
+    },
+    {
+     "t": "comp",
+     "id": "c3",
+     "kind": "nmos",
+     "x": -60,
+     "y": 40,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "M1"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c4",
+     "kind": "nmos",
+     "x": -60,
+     "y": -50,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "M3"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c5",
+     "kind": "pmos",
+     "x": -60,
+     "y": -130,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "M5"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c6",
+     "kind": "pmos",
+     "x": -130,
+     "y": -130,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "S1"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c7",
+     "kind": "pmos",
+     "x": -270,
+     "y": -130,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "S3"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w8",
+     "pts": [
+      {
+       "x": -60,
+       "y": 10
+      },
+      {
+       "x": -60,
+       "y": -20
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w9",
+     "pts": [
+      {
+       "x": -60,
+       "y": -80
+      },
+      {
+       "x": -60,
+       "y": -100
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w10",
+     "pts": [
+      {
+       "x": -20,
+       "y": -50
+      },
+      {
+       "x": -20,
+       "y": -130
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w11",
+     "pts": [
+      {
+       "x": -20,
+       "y": -100
+      },
+      {
+       "x": 60,
+       "y": -80
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w12",
+     "pts": [
+      {
+       "x": -130,
+       "y": -100
+      },
+      {
+       "x": -130,
+       "y": -90
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w13",
+     "pts": [
+      {
+       "x": -60,
+       "y": -90
+      },
+      {
+       "x": -310,
+       "y": -90
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w14",
+     "pts": [
+      {
+       "x": -270,
+       "y": -100
+      },
+      {
+       "x": -270,
+       "y": -10
+      },
+      {
+       "x": -60,
+       "y": -10
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c15",
+     "kind": "port",
+     "x": -310,
+     "y": -90,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vout-"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c16",
+     "kind": "port",
+     "x": -100,
+     "y": 40,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c17",
+     "kind": "port",
+     "x": -170,
+     "y": -130,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "CLK"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c18",
+     "kind": "port",
+     "x": -310,
+     "y": -130,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "CLK"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c19",
+     "kind": "nmos",
+     "x": 60,
+     "y": 40,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "M2"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c20",
+     "kind": "nmos",
+     "x": 60,
+     "y": -50,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "M4"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c21",
+     "kind": "pmos",
+     "x": 60,
+     "y": -130,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "M6"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c22",
+     "kind": "pmos",
+     "x": 130,
+     "y": -130,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "S2"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c23",
+     "kind": "pmos",
+     "x": 270,
+     "y": -130,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "S4"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w24",
+     "pts": [
+      {
+       "x": 60,
+       "y": 10
+      },
+      {
+       "x": 60,
+       "y": -20
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w25",
+     "pts": [
+      {
+       "x": 60,
+       "y": -80
+      },
+      {
+       "x": 60,
+       "y": -100
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w26",
+     "pts": [
+      {
+       "x": 20,
+       "y": -50
+      },
+      {
+       "x": 20,
+       "y": -130
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w27",
+     "pts": [
+      {
+       "x": 20,
+       "y": -100
+      },
+      {
+       "x": -60,
+       "y": -80
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w28",
+     "pts": [
+      {
+       "x": 130,
+       "y": -100
+      },
+      {
+       "x": 130,
+       "y": -90
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w29",
+     "pts": [
+      {
+       "x": 60,
+       "y": -90
+      },
+      {
+       "x": 310,
+       "y": -90
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w30",
+     "pts": [
+      {
+       "x": 270,
+       "y": -100
+      },
+      {
+       "x": 270,
+       "y": -10
+      },
+      {
+       "x": 60,
+       "y": -10
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c31",
+     "kind": "port",
+     "x": 310,
+     "y": -90,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vout+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c32",
+     "kind": "port",
+     "x": 100,
+     "y": 40,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vin-"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c33",
+     "kind": "port",
+     "x": 170,
+     "y": -130,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "CLK"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c34",
+     "kind": "port",
+     "x": 310,
+     "y": -130,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "CLK"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c35",
+     "kind": "nmos",
+     "x": 0,
+     "y": 120,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "M7"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w36",
+     "pts": [
+      {
+       "x": -60,
+       "y": 70
+      },
+      {
+       "x": -60,
+       "y": 80
+      },
+      {
+       "x": 60,
+       "y": 80
+      },
+      {
+       "x": 60,
+       "y": 70
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w37",
+     "pts": [
+      {
+       "x": 0,
+       "y": 80
+      },
+      {
+       "x": 0,
+       "y": 90
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c38",
+     "kind": "gnd",
+     "x": 0,
+     "y": 150,
+     "rot": 0,
+     "flip": false,
+     "props": {}
+    },
+    {
+     "t": "comp",
+     "id": "c39",
+     "kind": "port",
+     "x": -60,
+     "y": 120,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "CLK"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w40",
+     "pts": [
+      {
+       "x": -60,
+       "y": 120
+      },
+      {
+       "x": -40,
+       "y": 120
+      }
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "n": "Vout-",
+     "x": -310,
+     "y": -90
+    },
+    {
+     "n": "Vin+",
+     "x": -100,
+     "y": 40
+    },
+    {
+     "n": "CLK",
+     "x": -170,
+     "y": -130
+    },
+    {
+     "n": "CLK_2",
+     "x": -310,
+     "y": -130
+    },
+    {
+     "n": "Vout+",
+     "x": 310,
+     "y": -90
+    },
+    {
+     "n": "Vin-",
+     "x": 100,
+     "y": 40
+    },
+    {
+     "n": "CLK_3",
+     "x": 170,
+     "y": -130
+    },
+    {
+     "n": "CLK_4",
+     "x": 310,
+     "y": -130
+    },
+    {
+     "n": "CLK_5",
+     "x": -60,
+     "y": 120
+    }
+   ],
+   "prefix": "X",
+   "label": "top",
+   "modified": 1
+  },
+  {
+   "id": "my:eds-strongarm-s",
+   "name": "StrongARM symbol",
+   "as": "symbol",
+   "items": [
+    {
+     "t": "comp",
+     "id": "box",
+     "kind": "block",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "StrongARM",
+      "w": 180,
+      "h": 60,
+      "pinsL": "Vin+,Vin-",
+      "pinsR": "Vout+,Vout-",
+      "pinsT": "",
+      "pinsB": "CLK"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p0",
+     "kind": "port",
+     "x": -90,
+     "y": -10,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p1",
+     "kind": "port",
+     "x": -90,
+     "y": 10,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin-"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p2",
+     "kind": "port",
+     "x": 90,
+     "y": -10,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vout+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p3",
+     "kind": "port",
+     "x": 90,
+     "y": 10,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vout-"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p4",
+     "kind": "port",
+     "x": 0,
+     "y": 30,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "CLK"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "n": "Vin+",
+     "x": -90,
+     "y": -10
+    },
+    {
+     "n": "Vin-",
+     "x": -90,
+     "y": 10
+    },
+    {
+     "n": "Vout+",
+     "x": 90,
+     "y": -10
+    },
+    {
+     "n": "Vout-",
+     "x": 90,
+     "y": 10
+    },
+    {
+     "n": "CLK",
+     "x": 0,
+     "y": 30
+    }
+   ],
+   "prefix": "X",
+   "label": "top",
+   "modified": 1
+  },
+  {
+   "id": "my:eds-ctle",
+   "name": "CTLE",
+   "as": "group",
+   "items": [
+    {
+     "t": "wire",
+     "id": "w1",
+     "pts": [
+      {
+       "x": -90,
+       "y": -140
+      },
+      {
+       "x": 90,
+       "y": -140
+      }
+     ],
+     "bar": true
+    },
+    {
+     "t": "comp",
+     "id": "c2",
+     "kind": "label",
+     "x": 90,
+     "y": -140,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "VDD"
+     },
+     "ldx": 18,
+     "ldy": 11
+    },
+    {
+     "t": "comp",
+     "id": "c3",
+     "kind": "nmos",
+     "x": -70,
+     "y": -20,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "M1"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c4",
+     "kind": "nmos",
+     "x": 70,
+     "y": -20,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "M2"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c5",
+     "kind": "resistor",
+     "x": -70,
+     "y": -110,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "RD1"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w6",
+     "pts": [
+      {
+       "x": -70,
+       "y": -80
+      },
+      {
+       "x": -70,
+       "y": -50
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c7",
+     "kind": "isource",
+     "x": -70,
+     "y": 110,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "I1"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w8",
+     "pts": [
+      {
+       "x": -70,
+       "y": 10
+      },
+      {
+       "x": -70,
+       "y": 80
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c9",
+     "kind": "gnd",
+     "x": -70,
+     "y": 140,
+     "rot": 0,
+     "flip": false,
+     "props": {}
+    },
+    {
+     "t": "wire",
+     "id": "w10",
+     "pts": [
+      {
+       "x": -70,
+       "y": -60
+      },
+      {
+       "x": -130,
+       "y": -60
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c11",
+     "kind": "port",
+     "x": -130,
+     "y": -60,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vout-"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c12",
+     "kind": "resistor",
+     "x": 70,
+     "y": -110,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "RD2"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w13",
+     "pts": [
+      {
+       "x": 70,
+       "y": -80
+      },
+      {
+       "x": 70,
+       "y": -50
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c14",
+     "kind": "isource",
+     "x": 70,
+     "y": 110,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "I2"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w15",
+     "pts": [
+      {
+       "x": 70,
+       "y": 10
+      },
+      {
+       "x": 70,
+       "y": 80
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c16",
+     "kind": "gnd",
+     "x": 70,
+     "y": 140,
+     "rot": 0,
+     "flip": false,
+     "props": {}
+    },
+    {
+     "t": "wire",
+     "id": "w17",
+     "pts": [
+      {
+       "x": 70,
+       "y": -60
+      },
+      {
+       "x": 130,
+       "y": -60
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c18",
+     "kind": "port",
+     "x": 130,
+     "y": -60,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vout+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c19",
+     "kind": "port",
+     "x": -130,
+     "y": -20,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin+"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w20",
+     "pts": [
+      {
+       "x": -130,
+       "y": -20
+      },
+      {
+       "x": -110,
+       "y": -20
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c21",
+     "kind": "port",
+     "x": 130,
+     "y": -20,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vin-"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w22",
+     "pts": [
+      {
+       "x": 110,
+       "y": -20
+      },
+      {
+       "x": 130,
+       "y": -20
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c23",
+     "kind": "resistor",
+     "x": 0,
+     "y": 20,
+     "rot": 270,
+     "flip": false,
+     "props": {
+      "name": "RS"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c24",
+     "kind": "capacitor",
+     "x": 0,
+     "y": 60,
+     "rot": 270,
+     "flip": false,
+     "props": {
+      "name": "CS"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w25",
+     "pts": [
+      {
+       "x": -70,
+       "y": 20
+      },
+      {
+       "x": -30,
+       "y": 20
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w26",
+     "pts": [
+      {
+       "x": 30,
+       "y": 20
+      },
+      {
+       "x": 70,
+       "y": 20
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w27",
+     "pts": [
+      {
+       "x": -70,
+       "y": 60
+      },
+      {
+       "x": -30,
+       "y": 60
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w28",
+     "pts": [
+      {
+       "x": 30,
+       "y": 60
+      },
+      {
+       "x": 70,
+       "y": 60
+      }
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "n": "Vout-",
+     "x": -130,
+     "y": -60
+    },
+    {
+     "n": "Vout+",
+     "x": 130,
+     "y": -60
+    },
+    {
+     "n": "Vin+",
+     "x": -130,
+     "y": -20
+    },
+    {
+     "n": "Vin-",
+     "x": 130,
+     "y": -20
+    }
+   ],
+   "prefix": "X",
+   "label": "top",
+   "modified": 1
+  },
+  {
+   "id": "my:eds-ctle-s",
+   "name": "CTLE symbol",
+   "as": "symbol",
+   "items": [
+    {
+     "t": "comp",
+     "id": "box",
+     "kind": "block",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "CTLE",
+      "w": 140,
+      "h": 60,
+      "pinsL": "Vin+,Vin-",
+      "pinsR": "Vout+,Vout-",
+      "pinsT": "",
+      "pinsB": ""
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p0",
+     "kind": "port",
+     "x": -70,
+     "y": -10,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p1",
+     "kind": "port",
+     "x": -70,
+     "y": 10,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin-"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p2",
+     "kind": "port",
+     "x": 70,
+     "y": -10,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vout+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p3",
+     "kind": "port",
+     "x": 70,
+     "y": 10,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "Vout-"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "n": "Vin+",
+     "x": -70,
+     "y": -10
+    },
+    {
+     "n": "Vin-",
+     "x": -70,
+     "y": 10
+    },
+    {
+     "n": "Vout+",
+     "x": 70,
+     "y": -10
+    },
+    {
+     "n": "Vout-",
+     "x": 70,
+     "y": 10
+    }
+   ],
+   "prefix": "X",
+   "label": "top",
+   "modified": 1
+  },
+  {
+   "id": "my:eds-dfetap",
+   "name": "DFE tap",
+   "as": "group",
+   "items": [
+    {
+     "t": "comp",
+     "id": "c1",
+     "kind": "nmos",
+     "x": -60,
+     "y": -40,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "M1"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c2",
+     "kind": "nmos",
+     "x": 60,
+     "y": -40,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "M2"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "c3",
+     "kind": "isource",
+     "x": 0,
+     "y": 40,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "h1"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w4",
+     "pts": [
+      {
+       "x": -60,
+       "y": -10
+      },
+      {
+       "x": -60,
+       "y": 0
+      },
+      {
+       "x": 60,
+       "y": 0
+      },
+      {
+       "x": 60,
+       "y": -10
+      }
+     ]
+    },
+    {
+     "t": "wire",
+     "id": "w5",
+     "pts": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 10
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c6",
+     "kind": "gnd",
+     "x": 0,
+     "y": 70,
+     "rot": 0,
+     "flip": false,
+     "props": {}
+    },
+    {
+     "t": "comp",
+     "id": "c7",
+     "kind": "port",
+     "x": -120,
+     "y": -40,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "D+"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w8",
+     "pts": [
+      {
+       "x": -120,
+       "y": -40
+      },
+      {
+       "x": -100,
+       "y": -40
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c9",
+     "kind": "port",
+     "x": 120,
+     "y": -40,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "D-"
+     }
+    },
+    {
+     "t": "wire",
+     "id": "w10",
+     "pts": [
+      {
+       "x": 100,
+       "y": -40
+      },
+      {
+       "x": 120,
+       "y": -40
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "c11",
+     "kind": "port",
+     "x": -60,
+     "y": -70,
+     "rot": 90,
+     "flip": false,
+     "props": {
+      "name": "Vsum-"
+     },
+     "ldx": 0
+    },
+    {
+     "t": "comp",
+     "id": "c12",
+     "kind": "port",
+     "x": 60,
+     "y": -70,
+     "rot": 90,
+     "flip": false,
+     "props": {
+      "name": "Vsum+"
+     },
+     "ldx": 0
+    }
+   ],
+   "pins": [
+    {
+     "n": "D+",
+     "x": -120,
+     "y": -40
+    },
+    {
+     "n": "D-",
+     "x": 120,
+     "y": -40
+    },
+    {
+     "n": "Vsum-",
+     "x": -60,
+     "y": -70
+    },
+    {
+     "n": "Vsum+",
+     "x": 60,
+     "y": -70
+    }
+   ],
+   "prefix": "X",
+   "label": "top",
+   "modified": 1
+  },
+  {
+   "id": "my:eds-dfe-s",
+   "name": "DFE slice symbol",
+   "as": "symbol",
+   "items": [
+    {
+     "t": "comp",
+     "id": "box",
+     "kind": "block",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "DFE slice",
+      "w": 160,
+      "h": 80,
+      "pinsL": "Vin+,Vin-,>CK",
+      "pinsR": "D+,D-",
+      "pinsT": "",
+      "pinsB": ""
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p0",
+     "kind": "port",
+     "x": -80,
+     "y": -20,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p1",
+     "kind": "port",
+     "x": -80,
+     "y": 0,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "Vin-"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p2",
+     "kind": "port",
+     "x": -80,
+     "y": 20,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "CK"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p3",
+     "kind": "port",
+     "x": 80,
+     "y": -10,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "D+"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "p4",
+     "kind": "port",
+     "x": 80,
+     "y": 10,
+     "rot": 0,
+     "flip": true,
+     "props": {
+      "name": "D-"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "n": "Vin+",
+     "x": -80,
+     "y": -20
+    },
+    {
+     "n": "Vin-",
+     "x": -80,
+     "y": 0
+    },
+    {
+     "n": "CK",
+     "x": -80,
+     "y": 20
+    },
+    {
+     "n": "D+",
+     "x": 80,
+     "y": -10
+    },
+    {
+     "n": "D-",
+     "x": 80,
+     "y": 10
+    }
+   ],
+   "prefix": "X",
+   "label": "top",
+   "modified": 1
+  },
+  {
+   "id": "my:eds-mosvar",
+   "name": "MOS varactor",
+   "as": "symbol",
+   "items": [
+    {
+     "t": "shape",
+     "id": "l1",
+     "kind": "line",
+     "pts": [
+      {
+       "x": 0,
+       "y": -30
+      },
+      {
+       "x": 0,
+       "y": -5
+      }
+     ]
+    },
+    {
+     "t": "shape",
+     "id": "l2",
+     "kind": "line",
+     "pts": [
+      {
+       "x": -10,
+       "y": -5
+      },
+      {
+       "x": 10,
+       "y": -5
+      }
+     ],
+     "style": {
+      "lw": 2
+     }
+    },
+    {
+     "t": "shape",
+     "id": "l3",
+     "kind": "line",
+     "pts": [
+      {
+       "x": -10,
+       "y": 1
+      },
+      {
+       "x": 10,
+       "y": 1
+      }
+     ],
+     "style": {
+      "lw": 2
+     }
+    },
+    {
+     "t": "shape",
+     "id": "l4",
+     "kind": "line",
+     "pts": [
+      {
+       "x": -8,
+       "y": 1
+      },
+      {
+       "x": -8,
+       "y": 12
+      },
+      {
+       "x": 8,
+       "y": 12
+      },
+      {
+       "x": 8,
+       "y": 1
+      }
+     ]
+    },
+    {
+     "t": "shape",
+     "id": "l5",
+     "kind": "line",
+     "pts": [
+      {
+       "x": 0,
+       "y": 12
+      },
+      {
+       "x": 0,
+       "y": 30
+      }
+     ]
+    },
+    {
+     "t": "comp",
+     "id": "pG",
+     "kind": "port",
+     "x": 0,
+     "y": -30,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "G"
+     }
+    },
+    {
+     "t": "comp",
+     "id": "pSD",
+     "kind": "port",
+     "x": 0,
+     "y": 30,
+     "rot": 0,
+     "flip": false,
+     "props": {
+      "name": "SD"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "n": "G",
+     "x": 0,
+     "y": -30
+    },
+    {
+     "n": "SD",
+     "x": 0,
+     "y": 30
+    }
+   ],
+   "prefix": "C",
+   "label": "right",
+   "modified": 1
+  }
+ ],
+ "configs": []
+}
